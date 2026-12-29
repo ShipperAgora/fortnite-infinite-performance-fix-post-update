@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shipperagora.github.io/fortnite-infinite-performance-fix-post-update/sitemap.xml
